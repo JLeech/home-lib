@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Домашняя библиотека</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>Домашняя библиотека</h1>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Поиск по названию…" autocomplete="off" />
+      <select id="filter">
+        <option value="all">Все</option>
+        <option value="free">Только свободные</option>
+        <option value="borrowed">Только взятые</option>
+      </select>
+    </div>
+
+    <p class="hint">
+      Статус меняется в <code>books.json</code> (free / borrowed).
+    </p>
+  </header>
+
+  <main>
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <span id="count"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
